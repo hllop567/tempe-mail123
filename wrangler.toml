@@ -16,7 +16,7 @@ action = "process"
 [[d1_databases]]
 binding = "DB"
 database_name = "tempe-mail-db"
-database_id = "__D1_DATABASE_ID__"
+database_id = "0535bccb-15cb-4560-a3c4-130b9cc73c36"
 
 # Durable Objects for SSE realtime
 [[durable_objects.bindings]]
