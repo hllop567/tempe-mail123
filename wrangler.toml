@@ -34,7 +34,7 @@ new_sqlite_classes = ["RealtimeRoom"]
 
 # Custom domain route — populated by setup (web UI host, NOT the mail domain)
 [[routes]]
-pattern = "z3xcs2@oooot.online"
+pattern = "z3xcs2.oooot.online"
 custom_domain = true
 
 # Environment variables — populated by setup
