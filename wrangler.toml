@@ -42,7 +42,7 @@ custom_domain = true
 APP_NAME = "TempeMail"
 MAIL_DOMAIN = "oooot.online"
 WEB_HOST = "z3xcs2@oooot.online"
-WORKER_NAME = "tempe-mail"
+WORKER_NAME = "tempe-mail1222"
 CF_ZONE_MAP = "oooot.online=9a0fb051ab289948f586496a52083099"
 
 # Static assets (web UI)
